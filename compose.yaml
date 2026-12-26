@@ -1,0 +1,13 @@
+services:
+  love-calculator:
+    build: .
+    image: mubeedon/love:v1
+    container_name: love
+    ports:
+      - "5000:5000"
+    volumes:
+      - love_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  love_data:
