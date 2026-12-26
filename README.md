@@ -59,19 +59,26 @@ To list Docker volumes:
 <img width="548" height="366" alt="docker volume" src="https://github.com/user-attachments/assets/2ddd8805-6993-42d0-abcf-c470164d3786" />
 
 Important: Running docker compose down without -v preserves the named volume. Do not use docker compose down -v if you want to keep your database data.
-Useful Docker Commands
+
+**Useful Docker Commands**
 Check running services:
 docker compose ps
+
 View application logs:
 docker compose logs
+
 Restart the services:
 docker compose restart
+
 Stop the services without deleting database data:
 docker compose down
+
 Start the services again:
 docker compose up -d
+
 Health Check
 http://localhost:5000/health
+
 A healthy application returns:
 {"status":"healthy"}
 
